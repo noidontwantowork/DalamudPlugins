@@ -178,5 +178,41 @@
     "DownloadLinkTesting": "https://github.com/noidontwantowork/SlappyGrabby-SP/releases/download/SlappyGrabby.SP.0.1.1190/SlappyGrabby.SP.0.1.1190.zip",
     "IconUrl": "https://raw.githubusercontent.com/noidontwantowork/SlappyGrabby-SP/main/images/icon.png",
     "AcceptsFeedback": true
+  },
+  {
+    "Author": "Herculezz, erdelf, blackappleD",
+    "Name": "AutoDuty SP",
+    "Punchline": "自动跑本，解放双手。",
+    "Description": "一款用于 FFXIV 的 Dalamud 插件，可辅助创建并沿副本路径自动移动，支持 Duty Support、Trusts、Squadrons 等模式，实现副本内容的自动循环。需要 vnavmesh、BossmodReborn（或 Veyn's Boss Mod）以及 Wrath Combo 或 Rotation Solver Reborn。本版本为Relicable（自动化黄道古武任务线插件）做了优化适配。",
+    "Tags": [
+      "dungeon",
+      "automation",
+      "navigation",
+      "combat"
+    ],
+    "InternalName": "AutoDuty",
+    "AssemblyVersion": "0.0.0.40303",
+    "TestingAssemblyVersion": "0.0.0.40303",
+    "MinimumDalamudVersion": "15.0.0.0",
+    "RepoUrl": "https://github.com/noidontwantowork/AutoDuty-SP",
+    "ApplicableVersion": "any",
+    "ChangeLog": "基于 blackappleD/AutoDuty 0.0.0.40303 构建：移植 Ookura-Risona 修复分支对 5 个旧副本卡住问题的修复；README 汉化，显示名称改为 AutoDuty SP。",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdate": 1797416308,
+    "DownloadLinkInstall": "https://github.com/noidontwantowork/AutoDuty-SP/releases/download/AutoDuty.SP.0.0.0.40303/AutoDuty.SP.0.0.0.40303.zip",
+    "DownloadLinkUpdate": "https://github.com/noidontwantowork/AutoDuty-SP/releases/download/AutoDuty.SP.0.0.0.40303/AutoDuty.SP.0.0.0.40303.zip",
+    "DownloadLinkTesting": "https://github.com/noidontwantowork/AutoDuty-SP/releases/download/AutoDuty.SP.0.0.0.40303/AutoDuty.SP.0.0.0.40303.zip",
+    "IconUrl": "https://puni.sh/api/plugins/icon/54",
+    "ImageUrls": [
+      "https://s3.puni.sh/media/plugin/54/image-15l1o9gf3yg.png",
+      "https://s3.puni.sh/media/plugin/54/image-gc84lu4pdpb.png",
+      "https://s3.puni.sh/media/plugin/54/image-vkvtqki3ggh.png",
+      "https://s3.puni.sh/media/plugin/54/image-pw9lcsan22.png",
+      "https://s3.puni.sh/media/plugin/54/image-5lu04i95hz8.png"
+    ],
+    "AcceptsFeedback": true
   }
 ]
