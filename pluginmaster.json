@@ -214,5 +214,33 @@
       "https://s3.puni.sh/media/plugin/54/image-5lu04i95hz8.png"
     ],
     "AcceptsFeedback": true
+  },
+  {
+    "Author": "Pekururu / noidontwantowork(汉化&SP)",
+    "Name": "Armoryeet SP",
+    "Punchline": "安全清理兵装库中未使用的装备，支持批量移入背包。",
+    "Description": "Armoryeet SP 会找出兵装库中未穿戴且未在任何套装内的装备，供你检查并选择后移入背包。移动过程带有背包容量检查、批量移动和套装二次校验保护，界面与提示已完整汉化。",
+    "Tags": [
+      "inventory",
+      "armoury",
+      "gearset"
+    ],
+    "InternalName": "Armoryeet",
+    "MinimumDalamudVersion": "15.0.0.0",
+    "AssemblyVersion": "1.2.0.0",
+    "TestingAssemblyVersion": "1.2.0.0",
+    "RepoUrl": "https://github.com/noidontwantowork/Armoryeet-SP",
+    "ApplicableVersion": "any",
+    "ChangeLog": "Armoryeet SP 1.2.0.0：批量移动（一次确认后所有选中物品同帧提交至不同空背包槽位）、取消副本限制、完整简体中文本地化（主界面、设置、命令提示、状态与跳过原因、Diktat 主题编辑器）。",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdate": 1798251439,
+    "DownloadLinkInstall": "https://github.com/noidontwantowork/Armoryeet-SP/releases/download/v1.2.0.0/Armoryeet.SP.1.2.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/noidontwantowork/Armoryeet-SP/releases/download/v1.2.0.0/Armoryeet.SP.1.2.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/noidontwantowork/Armoryeet-SP/releases/download/v1.2.0.0/Armoryeet.SP.1.2.0.0.zip",
+    "IconUrl": "https://raw.githubusercontent.com/noidontwantowork/Armoryeet-SP/main/src/Armoryeet/images/icon.png",
+    "AcceptsFeedback": true
   }
 ]
