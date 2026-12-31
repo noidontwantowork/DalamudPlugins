@@ -1,0 +1,41 @@
+name: Sync pluginmaster
+
+on:
+  schedule:
+    # 每小时整点（UTC 整点 = 北京时间整点）
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-pluginmaster
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Sync plugin entries from upstream
+        id: sync
+        run: python3 .github/scripts/sync_pluginmaster.py
+
+      - name: Commit and push
+        if: steps.sync.outputs.changed == 'true'
+        env:
+          COMMIT_SUBJECT: ${{ steps.sync.outputs.subject }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pluginmaster.json
+          if git diff --cached --quiet; then
+            echo "pluginmaster.json is unchanged"
+            exit 0
+          fi
+          git commit -m "chore(pluginmaster): ${COMMIT_SUBJECT}"
+          git pull --rebase --autostash origin main
+          git push

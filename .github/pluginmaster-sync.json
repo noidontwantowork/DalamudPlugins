@@ -1,0 +1,11 @@
+{
+  "rules": [
+    {
+      "id": "slappy-grabby-cn",
+      "upstream": "https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json",
+      "match": {
+        "Name": "Slappy & Grabby 国服版"
+      }
+    }
+  ]
+}
