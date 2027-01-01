@@ -131,9 +131,10 @@
     "Author": "OmegaJackie",
     "Name": "Relicable",
     "InternalName": "Relicable",
-    "AssemblyVersion": "1.6.0.9",
+    "AssemblyVersion": "1.6.0.11",
     "Punchline": "自动推进黄道古武任务线",
     "Description": "面向国服的黄道古武任务线工具，调度vnavmesh、Bossmod Reborn、Rotation Solver Reborn、Lifestream、AutoDuty、TextAdvance等第三方插件配合。警告：本插件仅能基本完成黄道古武全流程，目前正在优化中，可能会出现各类任务bug，修复可能需要大量时间。",
+    "ChangeLog": "1.6.0.11：移植 Qiolin 跨服巡查文书 FATE（AutoWorldHopForBookFates / WorldHopWaitMinutes）与同区优先 FATE；修复 BossMod Reborn 7.5.8.35+ AI 耦合导致的选中目标不攻击/不下坐骑；新增 Navex 原生寻路与连续算路失败改走地图旗标；依赖页新增可选 Navex 并修正 AutoRetainer 名称。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/noidontwantowork/Relicable",
     "IconUrl": "https://raw.githubusercontent.com/noidontwantowork/Relicable/main/icon.png",
@@ -143,6 +144,7 @@
       "automation"
     ],
     "DalamudApiLevel": 15,
+    "LastUpdate": 1798803501,
     "DownloadLinkInstall": "https://github.com/noidontwantowork/Relicable/releases/latest/download/Relicable.zip",
     "DownloadLinkUpdate": "https://github.com/noidontwantowork/Relicable/releases/latest/download/Relicable.zip",
     "DownloadLinkTesting": "https://github.com/noidontwantowork/Relicable/releases/latest/download/Relicable.zip"
