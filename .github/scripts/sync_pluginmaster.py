@@ -15,7 +15,10 @@ Rules live in .github/pluginmaster-sync.json:
 
 For each rule the matching upstream entry is compared with the local entry.
 When any key or value differs, the local entry is replaced with the upstream
-entry verbatim (all keys and values). Add another rule to sync another plugin.
+entry verbatim (all keys and values), except keys listed in "ignoreFields",
+which are stripped from the synced entry and never written locally.
+
+Add another rule to sync another plugin.
 """
 
 import json
@@ -92,6 +95,11 @@ def main():
             log("[skip] %s: upstream has no entry matching %s" % (rule_id, match_fields))
             continue
         upstream_entry = upstream_entries[upstream_index]
+        ignore_fields = rule.get("ignoreFields") or []
+        if ignore_fields:
+            upstream_entry = {
+                key: value for key, value in upstream_entry.items() if key not in ignore_fields
+            }
 
         local_index = find_one(local, local_match_fields, "%s local" % rule_id)
         old_version = local[local_index].get("AssemblyVersion") if local_index is not None else None
